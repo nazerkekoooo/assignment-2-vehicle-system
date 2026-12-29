@@ -1,8 +1,7 @@
 public abstract class Vehicle {
     private String brand;
-    protected int year;      // subclasses can use it directly
-    private Driver driver;   // vehicle "has a" driver
-
+    protected int year;      
+    private Driver driver;   
     public Vehicle(String brand, int year) {
         this.brand = brand;
         this.year = year;
@@ -25,7 +24,7 @@ public abstract class Vehicle {
     }
 
     public void displayDriver() {
-        // check for null, a vehicle may have no driver yet
+    
         if (driver != null) {
             driver.displayDriverInfo();
         } else {
