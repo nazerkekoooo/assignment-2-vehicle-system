@@ -7,7 +7,6 @@ public class Driver {
         this.licenseNumber = licenseNumber;
     }
 
-    // default access: visible only inside the same package
     String getName() {
         return name;
     }
